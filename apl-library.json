@@ -1,0 +1,20 @@
+{
+  "name": "hexdb",
+  "package": "hexdb",
+  "version": "1.0.0",
+  "title": "مكتبة hexdb للغة APL",
+  "description": "مكتبة hexdb للغة APL. كلمات عربية للغة APL تلف حزمة hexdb.",
+  "entry": "hexdb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hexdb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hexdb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hexdb"
+}
